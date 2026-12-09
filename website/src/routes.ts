@@ -19,7 +19,7 @@ import { ModernWebDevelopment } from "./pages/articles/ModernWebDevelopment";
 import { MobileAppTrends } from "./pages/articles/MobileAppTrends";
 import { DigitalTransformation } from "./pages/articles/DigitalTransformation";
 
-export const router = createBrowserRouter([
+export const router = ((routes: any, opts: any = {}) => createBrowserRouter(routes, { basename: import.meta.env.BASE_URL, ...opts }))([
   {
     path: "/",
     Component: LandingPage,
